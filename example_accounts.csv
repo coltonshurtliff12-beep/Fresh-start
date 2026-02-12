@@ -1,0 +1,13 @@
+Code,Name,Type
+1000,Cash,Asset
+1100,Accounts Receivable,Asset
+1200,Equipment,Asset
+2000,Accounts Payable,Liability
+2100,Loans Payable,Liability
+3000,Owner Equity,Equity
+4000,Sales Revenue,Revenue
+4100,Service Revenue,Revenue
+5000,Rent Expense,Expense
+5100,Utilities Expense,Expense
+5200,Supplies Expense,Expense
+5300,Salaries Expense,Expense
